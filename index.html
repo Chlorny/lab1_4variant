@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>лабораторна робота 1</title>
+</head>
+<body>
+    <h1>лабораторна робота 1</h1>
+    <h2>Основи побудови та публікації HTML-документів</h2>
+    <p>Варіант 4</p>
+
+    <h2>Оформлений текст</h2>
+
+    <p>
+        Загальна кількість перестановок з <i>n</i><br>
+        елементів дорівнює <b>добутку всіх<br>
+        цілих чисел</b> від <i>1</i> до <i>n</i>:<br>
+        P<sub>n</sub> = 1&bull;2&bull;3&bull;...&bull;(n-2)&bull;(n-1)&bull;n.
+    </p>
+
+    <h2>Дисципліни 3-го курсу</h2>
+
+    <dl>
+        <dt>Архітектура комп'ютерів</dt>
+        <dd>Вивчення будови та принципів роботи комп'ютерів.</dd>
+
+        <dt>Інтернет-технології</dt>
+        <dd>Вивчення HTML, CSS, JavaScript та створення вебсайтів.</dd>
+
+        <dt>Програмування</dt>
+        <dd>Розробка програм мовами C#, Java та Python.</dd>
+    </dl>
+
+    <h2>Періодична система хімічних елементів</h2>
+
+    <table border="1">
+        <tr>
+            <th>Період</th>
+            <th>1</th>
+            <th>2</th>
+            <th>13</th>
+            <th>14</th>
+            <th>15</th>
+            <th>16</th>
+            <th>17</th>
+            <th>18</th>
+        </tr>
+        <tr>
+            <th>1</th>
+            <td>1<br><b>H</b></td>
+            <td colspan="6"></td>
+            <td>2<br><b>He</b></td>
+        </tr>
+        <tr>
+            <th>2</th>
+            <td>3<br><b>Li</b></td>
+            <td>4<br><b>Be</b></td>
+            <td>5<br><b>B</b></td>
+            <td>6<br><b>C</b></td>
+            <td>7<br><b>N</b></td>
+            <td>8<br><b>O</b></td>
+            <td>9<br><b>F</b></td>
+            <td>10<br><b>Ne</b></td>
+        </tr>
+    </table>
+
+    <h2>Комплектуючі ПК</h2>
+
+    <form>
+        <p>
+            cpu:
+            <input type="text" name="cpu" required>
+        </p>
+
+        <p>
+            motherboard:
+            <input type="text" name="plata">
+        </p>
+
+        <p>
+           gpu:
+            <input type="text" name="videokarta">
+        </p>
+
+        <p>
+            ram:
+            <select name="pamyat">
+                <option value="8">8 ГБ</option>
+                <option value="16">16 ГБ</option>
+                <option value="32">32 ГБ</option>
+                <option value="64">64 ГБ</option>
+            </select>
+        </p>
+
+        <p>
+            накопичувач:
+            <label>
+                <input type="radio" name="nakopychuvach" value="SSD"> SSD
+            </label>
+            <label>
+                <input type="radio" name="nakopychuvach" value="HDD"> HDD
+            </label>
+        </p>
+
+        <p>
+            обсяг накопичувача (ГБ):
+            <input type="number" name="obsyag" min="1">
+        </p>
+
+        <p>
+            потужність блока живлення (Вт):
+            <input type="number" name="potuzhnist" min="1">
+        </p>
+
+        <p>
+            <label>
+                <input type="checkbox" name="korpus">
+                Наявність корпуса
+            </label>
+        </p>
+
+        <input type="submit" value="Зберегти">
+        <input type="reset" value="Очистити">
+    </form>
+
+    <h2>Посилання</h2>
+
+    <p>Натисніть, щоб перейти на сайт</p>
+
+    <img src="vse.png" alt="посилання" usemap="#karta">
+
+    <map name="karta">
+        <area shape="rect" coords="0,0,65,66"
+              href="https://dec.nure.ua/"
+              alt="Кафедра ЕOМ">
+
+        <area shape="rect" coords="65,0,130,66"
+              href="https://nure.ua/"
+              alt="Університет">
+
+        <area shape="rect" coords="130,0,195,66"
+              href="https://cist2.nure.ua/ias/app/tt/f?p=778:201:6350635788352081:::201:P201_FIRST_DATE,P201_LAST_DATE,P201_GROUP,P201_POTOK:01.09.2026,31.01.2027,11412147,0:"
+              alt="Розклад">
+    </map>
+
+
+</body>
+</html>
